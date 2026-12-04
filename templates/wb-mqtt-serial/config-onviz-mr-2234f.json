@@ -1,0 +1,176 @@
+{
+    "device_type": "onviz-mr-2234f",
+    "title": "template_title",
+    "group": "g-curtain",
+
+    "device": {
+        "name": "Onviz MR-2234F",
+        "id": "onviz_mr_2234f",
+
+        "protocol": "dooya",
+        "response_timeout_ms": 100,
+        "guard_interval_us": 5000,
+
+        "groups": [
+            {
+                "id": "g_control",
+                "title": "g_control"
+            },
+            {
+                "id": "g_settings",
+                "title": "g_settings"
+            }
+        ],
+
+        "channels": [
+            {
+                "name": "position",
+                "reg_type": "position",
+                "address": "0x02",
+                "type": "range",
+                "max": 100,
+                "group": "g_control"
+            },
+            {
+                "name": "open",
+                "reg_type": "command",
+                "address": "0x01",
+                "type": "pushbutton",
+                "group": "g_control"
+            },
+            {
+                "name": "close",
+                "reg_type": "command",
+                "address": "0x02",
+                "type": "pushbutton",
+                "group": "g_control"
+            },
+            {
+                "name": "stop",
+                "reg_type": "command",
+                "address": "0x03",
+                "type": "pushbutton",
+                "group": "g_control"
+            },
+            {
+                "name": "motor_status",
+                "reg_type": "status",
+                "address": "0x05",
+                "string_data_size": 10,
+                "enabled": false,
+                "group": "g_control"
+            },
+            {
+                "name": "direction_inversion",
+                "reg_type": "param",
+                "address": "0x03",
+                "type": "switch",
+                "enabled": false,
+                "group": "g_settings"
+            },
+            {
+                "name": "manual_start",
+                "reg_type": "param",
+                "address": "0x04",
+                "type": "switch",
+                "on_value": 0,
+                "off_value": 1,
+                "enabled": false,
+                "group": "g_settings"
+            },
+            {
+                "name": "dry_contact_switch",
+                "reg_type": "param",
+                "address": "0x27",
+                "enum": [1, 2, 3, 4],
+                "enum_titles": [
+                    "dry_contact_switch_enum_0",
+                    "dry_contact_switch_enum_1",
+                    "dry_contact_switch_enum_2",
+                    "dry_contact_switch_enum_3"
+                ],
+                "enabled": false,
+                "group": "g_settings"
+            },
+            {
+                "name": "phase_switch",
+                "reg_type": "param",
+                "address": "0x28",
+                "enum": [0, 1],
+                "enum_titles": [
+                    "phase_switch_enum_0",
+                    "phase_switch_enum_1"
+                ],
+                "enabled": false,
+                "group": "g_settings"
+            },
+            {
+                "name": "delete_limits",
+                "reg_type": "command",
+                "address": "0x07",
+                "type": "pushbutton",
+                "enabled": false,
+                "group": "g_settings"
+            },
+            {
+                "name": "factory_reset",
+                "reg_type": "command",
+                "address": "0x08",
+                "type": "pushbutton",
+                "enabled": false,
+                "group": "g_settings"
+            }
+        ],
+
+        "translations": {
+            "en": {
+                "template_title": "Onviz MR-2234F (sliding curtain motor)",
+
+                "g_control": "Control",
+                "g_settings": "Settings",
+
+                "position": "Position",
+                "open": "Open",
+                "close": "Close",
+                "stop": "Stop",
+                "motor_status": "Motor Status",
+                "direction_inversion": "Direction Inversion",
+                "manual_start": "Start by Hand Pull",
+                "dry_contact_switch": "Dry Contact Switch Type",
+                "dry_contact_switch_enum_0": "Two-Button Momentary",
+                "dry_contact_switch_enum_1": "Two-Button Latching",
+                "dry_contact_switch_enum_2": "DC246",
+                "dry_contact_switch_enum_3": "One-Button",
+                "phase_switch": "Phase Switch Type",
+                "phase_switch_enum_0": "Normal",
+                "phase_switch_enum_1": "Hotel Mode",
+                "delete_limits": "Delete Limits",
+                "factory_reset": "Factory Reset"
+            },
+            "ru": {
+                "template_title": "Onviz MR-2234F (мотор раздвижных штор)",
+
+                "g_control": "Управление",
+                "g_settings": "Настройки",
+
+                "position": "Позиция",
+                "open": "Открыть",
+                "close": "Закрыть",
+                "stop": "Остановить",
+                "motor_status": "Состояние мотора",
+                "direction_inversion": "Инверсия направления",
+                "manual_start": "Запуск рывком шторы",
+                "dry_contact_switch": "Тип выключателя на сухом контакте",
+                "dry_contact_switch_enum_0": "Двухклавишный без фиксации",
+                "dry_contact_switch_enum_1": "Двухклавишный с фиксацией",
+                "dry_contact_switch_enum_2": "DC246",
+                "dry_contact_switch_enum_3": "Одноклавишный",
+                "phase_switch": "Тип фазного выключателя",
+                "phase_switch_enum_0": "Обычный",
+                "phase_switch_enum_1": "Гостиничный режим",
+                "delete_limits": "Удалить крайние положения",
+                "factory_reset": "Сбросить настройки"
+            }
+        }
+    }
+}
