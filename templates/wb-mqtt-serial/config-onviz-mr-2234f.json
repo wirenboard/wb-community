@@ -82,7 +82,13 @@
                 "name": "dry_contact_switch",
                 "reg_type": "param",
                 "address": "0x27",
-                "max": 4,
+                "enum": [1, 2, 3, 4],
+                "enum_titles": [
+                    "dry_contact_switch_enum_0",
+                    "dry_contact_switch_enum_1",
+                    "dry_contact_switch_enum_2",
+                    "dry_contact_switch_enum_3"
+                ],
                 "enabled": false,
                 "group": "g_settings"
             },
@@ -90,7 +96,11 @@
                 "name": "phase_switch",
                 "reg_type": "param",
                 "address": "0x28",
-                "max": 1,
+                "enum": [0, 1],
+                "enum_titles": [
+                    "phase_switch_enum_0",
+                    "phase_switch_enum_1"
+                ],
                 "enabled": false,
                 "group": "g_settings"
             },
@@ -99,6 +109,7 @@
                 "reg_type": "command",
                 "address": "0x07",
                 "type": "pushbutton",
+                "enabled": false,
                 "group": "g_settings"
             },
             {
@@ -126,7 +137,13 @@
                 "direction_inversion": "Direction Inversion",
                 "manual_start": "Start by Hand Pull",
                 "dry_contact_switch": "Dry Contact Switch Type",
+                "dry_contact_switch_enum_0": "Two-Button Momentary",
+                "dry_contact_switch_enum_1": "Two-Button Latching",
+                "dry_contact_switch_enum_2": "DC246",
+                "dry_contact_switch_enum_3": "One-Button",
                 "phase_switch": "Phase Switch Type",
+                "phase_switch_enum_0": "Normal",
+                "phase_switch_enum_1": "Hotel Mode",
                 "delete_limits": "Delete Limits",
                 "factory_reset": "Factory Reset"
             },
@@ -144,7 +161,13 @@
                 "direction_inversion": "Инверсия направления",
                 "manual_start": "Запуск рывком шторы",
                 "dry_contact_switch": "Тип выключателя на сухом контакте",
+                "dry_contact_switch_enum_0": "Двухклавишный без фиксации",
+                "dry_contact_switch_enum_1": "Двухклавишный с фиксацией",
+                "dry_contact_switch_enum_2": "DC246",
+                "dry_contact_switch_enum_3": "Одноклавишный",
                 "phase_switch": "Тип фазного выключателя",
+                "phase_switch_enum_0": "Обычный",
+                "phase_switch_enum_1": "Гостиничный режим",
                 "delete_limits": "Удалить крайние положения",
                 "factory_reset": "Сбросить настройки"
             }
