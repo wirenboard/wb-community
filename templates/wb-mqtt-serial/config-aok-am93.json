@@ -1,0 +1,202 @@
+{
+  "device_type": "A-OK AM93-1.2-80-EM-P RS485 9600 v2",
+  "title": "am93_title",
+  "group": "g-curtain",
+  "device": {
+    "name": "A-OK AM93",
+    "id": "aok-am93",
+    "protocol": "a_ok",
+    "groups": [
+      {
+        "id": "control",
+        "title": "control"
+      },
+      {
+        "id": "status",
+        "title": "status"
+      },
+      {
+        "id": "settings",
+        "title": "settings"
+      }
+    ],
+    "channels": [
+      {
+        "id": "open",
+        "name": "open",
+        "group": "control",
+        "reg_type": "command",
+        "address": "0xdd",
+        "type": "pushbutton",
+        "enabled": true
+      },
+      {
+        "id": "stop",
+        "name": "stop",
+        "group": "control",
+        "reg_type": "command",
+        "address": "0xcc",
+        "type": "pushbutton",
+        "enabled": true
+      },
+      {
+        "id": "close",
+        "name": "close",
+        "group": "control",
+        "reg_type": "command",
+        "address": "0xee",
+        "type": "pushbutton",
+        "enabled": true
+      },
+      {
+        "id": "set_open_percent",
+        "name": "set_open_percent",
+        "group": "control",
+        "reg_type": "position",
+        "address": 0,
+        "type": "range",
+        "min": 0,
+        "max": 100,
+        "scale": -1,
+        "offset": 100,
+        "read_period_ms": 750,
+        "enabled": true,
+        "units": "%"
+      },
+      {
+        "id": "running",
+        "name": "running",
+        "group": "status",
+        "reg_type": "status",
+        "address": "0xcc00:32:1",
+        "type": "switch",
+        "readonly": true,
+        "read_period_ms": 750,
+        "enabled": true
+      },
+      {
+        "id": "limits_learned",
+        "name": "limits_learned",
+        "group": "status",
+        "reg_type": "status",
+        "address": "0xcc00:33:1",
+        "type": "switch",
+        "readonly": true,
+        "read_period_ms": 750,
+        "enabled": true
+      },
+      {
+        "id": "open_percent",
+        "name": "open_percent",
+        "group": "status",
+        "reg_type": "status",
+        "address": "0xcc00:24:8",
+        "type": "value",
+        "readonly": true,
+        "read_period_ms": 750,
+        "enabled": true,
+        "units": "%",
+        "scale": -1,
+        "offset": 100
+      },
+      {
+        "id": "actual_rpm",
+        "name": "actual_rpm",
+        "group": "status",
+        "reg_type": "status",
+        "address": "0xcc00:16:8",
+        "type": "value",
+        "readonly": true,
+        "read_period_ms": 750,
+        "enabled": true,
+        "units": "rpm"
+      },
+      {
+        "id": "configured_rpm",
+        "name": "configured_rpm",
+        "group": "settings",
+        "reg_type": "status",
+        "address": "0xcaca:16:8",
+        "type": "value",
+        "readonly": true,
+        "read_period_ms": 5000,
+        "enabled": true,
+        "units": "rpm"
+      },
+      {
+        "id": "set_rpm",
+        "name": "set_rpm",
+        "group": "settings",
+        "reg_type": "param",
+        "write_address": "0xd9",
+        "type": "range",
+        "min": 80,
+        "max": 130,
+        "enabled": true,
+        "units": "rpm"
+      },
+      {
+        "id": "hand_pull",
+        "name": "hand_pull",
+        "group": "settings",
+        "reg_type": "zonebit",
+        "address": 0,
+        "type": "switch",
+        "enabled": true,
+        "read_period_ms": 5000,
+        "scale": -1,
+        "offset": 1
+      },
+      {
+        "id": "reverse",
+        "name": "reverse",
+        "group": "settings",
+        "reg_type": "zonebit",
+        "address": 1,
+        "type": "switch",
+        "enabled": true,
+        "read_period_ms": 5000
+      },
+      {
+        "id": "slow_start",
+        "name": "slow_start",
+        "group": "settings",
+        "reg_type": "zonebit",
+        "address": 3,
+        "type": "switch",
+        "enabled": true,
+        "read_period_ms": 5000,
+        "scale": -1,
+        "offset": 1
+      }
+    ],
+    "translations": {
+      "en": {
+        "am93_title": "A-OK AM93-1.2/80-EM-P (RS-485, 80–130 rpm)",
+        "open_percent": "Opening after calibration, %",
+        "actual_rpm": "Actual speed, rpm",
+        "configured_rpm": "Configured speed, rpm",
+        "hand_pull": "Touch Motion"
+      },
+      "ru": {
+        "am93_title": "A-OK AM93-1.2/80-EM-P (RS-485, 80–130 rpm)",
+        "control": "Управление",
+        "status": "Состояние",
+        "settings": "Настройки мотора",
+        "open": "Открыть",
+        "close": "Закрыть",
+        "stop": "Стоп",
+        "set_open_percent": "Задать открытие, %",
+        "open_percent": "Открытие после обучения, %",
+        "running": "Мотор в движении",
+        "limits_learned": "Концевики обучены",
+        "actual_rpm": "Текущая скорость, об/мин",
+        "hand_pull": "Touch Motion — запуск от потягивания",
+        "reverse": "Инверсия направления",
+        "slow_start": "Плавный старт",
+        "configured_rpm": "Заданная скорость, об/мин",
+        "set_rpm": "Задать скорость, об/мин"
+      }
+    }
+  }
+}
